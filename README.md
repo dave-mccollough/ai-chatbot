@@ -16,3 +16,11 @@
   - `pip install python-dotenv`
 - Install OpenAI SDK
   - `pip install openai`
+
+## Running the app
+
+- `python3 chatbot.py`
+
+## Exit virtual environment
+
+- `deactivate`
